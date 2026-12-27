@@ -4,9 +4,9 @@ Fixes your Resolume Arena comps for any computer. From Lost Pixel Media.
 
 ## Download
 
-**[Download LP Comp Fixer for Windows](https://github.com/ZombieHunter512/lp-comp-fixer-releases/releases/latest)**
+**[Download LP Comp Fixer 2.1 for Windows](https://github.com/ZombieHunter512/lp-comp-fixer-releases/raw/main/LP_Comp_Fixer_2.1.exe)**
 
-On that page, click the `.exe` file under **Assets**.
+Click the link and the `.exe` downloads.
 
 ## What it does
 
